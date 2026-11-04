@@ -61,36 +61,6 @@ OpenAPI 명세를 가져와 변경을 검토·선택 반영하고, 환경/변수
 
 <br />
 
-<table>
-  <tr>
-    <td width="74%" valign="middle">
-      <a href="https://poli.it.kr">
-        <img src="./assets/poli.svg" width="100%" alt="Poli — personalized National Assembly activity feed" />
-      </a>
-    </td>
-    <td width="26%" align="center" valign="middle">
-      <a href="https://poli.it.kr">
-        <img src="https://poli.it.kr/brand/poli-wordmark.svg" width="150" alt="Poli logo" />
-      </a>
-      <br />
-      <a href="https://poli.it.kr">
-        <img src="https://poli.it.kr/brand/poli/avatar-v1/wave.png" width="190" alt="Poli character" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-### Poli
-
-**내 관심사로 받아보는 국회 소식.** 대한민국 국회의 공식 공공 데이터를 바탕으로 의원, 정당, 법안, 관심사를 구독하고 필요한 변화를 개인 피드로 모아보는 서비스입니다.
-
-공식 원문과 출처를 중심에 두고, AI는 법안과 활동을 더 빠르게 이해하기 위한 요약과 의미 매칭에 사용합니다. PWA, 정기 수집 worker, pgvector 기반 관심사 후보 검색, 개인화 알림/다이제스트 구조까지 하나의 제품 흐름으로 구성하고 있습니다.
-
-**Next.js · NestJS · PostgreSQL/pgvector · Drizzle · Redis/BullMQ · OpenAI · PWA**  
-[Live](https://poli.it.kr)
-
-<br />
-
 ## Toolbox
 
 | Product surface | Systems & data | Delivery & observability | AI & automation |
