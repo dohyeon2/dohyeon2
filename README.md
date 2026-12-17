@@ -11,11 +11,9 @@
 
 <br />
 
-## Build the thing that changes the bottleneck.
+## AI 에이전트에게 구현을 맡기고, 기준과 검수는 제가 합니다.
 
-사람에게 실제로 쓰이는 시스템을 만드는 **Software Engineer**입니다.
-
-시각디자인에서 출발해 Frontend를 가장 오래 다뤘지만, 문제를 해결하는 데 필요하다면 모바일 앱, Backend, Infrastructure, AI workflow까지 경계를 두지 않습니다. 익숙한 기술을 문제에 끼워 맞추기보다 **맥락과 구조를 파악하고 → 병목을 찾고 → 필요한 것을 학습해 만들고 → 관찰하고 → 다음 실행을 위해 축적하는 방식**으로 일합니다.
+시각디자인에서 출발해 프론트엔드를 가장 오래 다뤘고, 지금은 AI 에이전트 여러 개에 일을 나눠 맡겨 웹·앱·서버를 만들고 운영합니다. 에이전트가 혼자 해도 되는 일과 먼저 물어야 하는 일을 나누고, 올리기 전 리뷰 관문과 되돌리는 방법을 먼저 정합니다.
 
 ```text
 context → bottleneck → learn → build → observe → accumulate
