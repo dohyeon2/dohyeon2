@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Ju Dohyeon — Software Engineer" />
+  <img src="./assets/hero.svg" width="100%" alt="Ju Dohyeon — AI Product Engineer" />
 </p>
 
 <p align="center">
